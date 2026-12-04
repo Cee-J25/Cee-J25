@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal introduction and contact website.">
+  <title>Radebe LK| Personal Site</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Go to home">Mine<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">☼</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR CONNECTIONS</p>
+        <h1>Hey, I'm <span class="accent">Lindo</span></h1>
+        <p class="hero-role">Student · Developer · Creative Thinker</p>
+        <p class="intro">I'm a young aspiring full-stack web developer currently pursuing a degree with a focus on Computer Science. With working knowledge in Java, C++, HTML, and CSS, I'm actively expanding my skills by learning Python and JavaScript. I enjoy building clean, responsive web interfaces and solving technical challenges with code. Based in South Africa, I have a strong preference in growth either, physically, creatively and technically.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Let's connect <span>↗</span></a>
+          <a class="btn secondary" href="#about">More about me</a>
+        </div>
+        <div class="social-row" aria-label="Social links">
+          <a href="https://www.instagram.com/lindor_cxxiii/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a href="https://www.facebook.com/share/1DLQdyAnMp/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+          <a href="https://www.linkedin.com/in/lindokuhle-radebe-2582a5263/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/Cee-J25" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative profile panel">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar" aria-hidden="true">YN</div>
+          <p class="card-label">A LITTLE ABOUT ME</p>
+          <h2>Curious by nature.<br>Driven by possibility.</h2>
+          <p class="card-foot">Based in South Africa <span>✳</span></p>
+        </div>
+        <span class="floating-tag tag-top">LEARN · BUILD · GROW · GYM</span>
+        <span class="floating-tag tag-bottom">EST. 2026</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / INTRODUCTION</p><h2>A little <span class="accent">about me.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">This is just a little about me, where i am, where i want to be. Obviously, this is a brief overview, and there's much more to discover. Stay tuned on my socials!</p>
+        <div class="about-detail">
+          <p>I'm Lindokuhle K., based in Lephalale, a small town in the Limpopo province of South Africa. I'm currently studying and trying to work part-time so i can build my portfolio. I enjoy challenging myself, exploring ideas, and turning curiosity into practical projects.
+          </p>
+          <p>I'm especially interested in finance, mining and engineering. This site is a simple place to introduce myself and make it easy for people to reach me. Show my current and future endeavors.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="interests section" id="interests">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I’M INTO</p><h2>Things that <span class="accent">move me.</span></h2></div>
+      <div class="interest-grid">
+        <article class="interest-card"><span>⌘</span><h3>Technology</h3><p>Software, coding, digital tools and solving problems.</p></article>
+        <article class="interest-card"><span>◉</span><h3>Creativity</h3><p>Design, photography, ideas and creative expression.</p></article>
+        <article class="interest-card"><span>↗</span><h3>Growth</h3><p>Learning new skills, taking on challenges and improving.</p></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">03 / GET IN TOUCH</p>
+        <h2>Have something in <span class="accent">mind?</span></h2>
+        <p>Whether it's a project, opportunity, collaboration or simply a conversation, feel free to reach out.</p>
+        <div class="contact-actions">
+          <a class="btn primary" id="callLink" href="tel:+27638266433">Call me</a>
+          <a class="btn secondary" id="messageLink" href="https://wa.me/27638266433" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn secondary" id="emailLink" href="mailto:jardanicapital@outlook.com">Email me</a>
+        </div>
+        <button class="copy-email" id="copyEmail" type="button">Copy email address <span>⧉</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> RADEBE LK. Made with intention.</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
